@@ -197,7 +197,7 @@ export const RuleModal: React.FC<Props> = ({ isOpen, onClose, onAdjustMoney }) =
                   <h3 style={{ color: '#2c3e50', borderBottom: '2px solid #ecf0f1', paddingBottom: '8px', marginBottom: '15px' }}>🏢 物件と借金</h3>
                   <p style={{ fontSize: '0.9rem', lineHeight: '1.6', color: '#34495e' }}>
                     ・物件のお店で実際に使った金額が、そのまま入札額になります（0円では買えません）。<br/>
-                    ・<b>ジャンル集めボーナス</b>：同じジャンル（カフェ・パン・スイーツ・グルメ・買い物・名所）の物件を3つ集めると、そのジャンルの決算の収益が2倍になります。<br/>
+                    ・<b>ジャンル集めボーナス</b>：同じジャンル（カフェ・パン・スイーツ・グルメ・買い物・体験・名所）の物件を3つ集めると、そのジャンルの決算の収益が2倍になります。<br/>
                     ・上限額を超えて買っても、ゲーム内では上限額として計算されます。<br/>
                     <span style={{ fontWeight: 'bold', color: '#8e44ad' }}>・公園などの「固定値」スポットは、入札額の入力は不要で、固定の金額が引かれます。</span><br/>
                     ・相手と同じ物件を選んだ場合は、**「実際の購入額が高い方」**が獲得します。（同額ならサイコロ勝負）<br/>
